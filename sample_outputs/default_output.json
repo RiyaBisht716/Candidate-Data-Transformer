@@ -1,0 +1,121 @@
+{
+  "candidate_id": "7a3b2c1d4e5f",
+  "full_name": "Riya Bhatt",
+  "emails": [
+    "riya.bhatt@email.com"
+  ],
+  "phones": [
+    "+919876543210"
+  ],
+  "location": null,
+  "links": [],
+  "headline": "Senior Software Engineer at Google",
+  "years_experience": 7,
+  "skills": [
+    "Python",
+    "Java",
+    "Machine Learning",
+    "Deep Learning",
+    "Natural Language Processing",
+    "TensorFlow",
+    "PyTorch",
+    "Pandas",
+    "NumPy",
+    "SQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Git",
+    "CI/CD",
+    "REST APIs",
+    "FastAPI",
+    "Flask",
+    "Apache Spark",
+    "Kafka",
+    "Apache Airflow",
+    "Data Engineering",
+    "ETL"
+  ],
+  "experience": [
+    {
+      "description": "Senior Software Engineer at Microsoft | Jan 2021 – Present",
+      "dates": "2021-01 – 2026-01"
+    },
+    {
+      "description": "Software Engineer at Infosys | Jun 2018 – Dec 2020",
+      "dates": "2018-06 – 2020-12"
+    }
+  ],
+  "education": [
+    {
+      "institution": "B.Tech in Computer Science | IIT Delhi",
+      "degree": "B.Tech in Computer Science",
+      "dates": "2014-01 – 2018-01"
+    }
+  ],
+  "provenance": [
+    {
+      "field": "emails",
+      "source": "csv",
+      "method": "pandas_csv"
+    },
+    {
+      "field": "emails",
+      "source": "resume",
+      "method": "regex"
+    },
+    {
+      "field": "full_name",
+      "source": "csv",
+      "method": "pandas_csv"
+    },
+    {
+      "field": "full_name",
+      "source": "resume",
+      "method": "regex"
+    },
+    {
+      "field": "headline",
+      "source": "csv",
+      "method": "pandas_csv"
+    },
+    {
+      "field": "phones",
+      "source": "csv",
+      "method": "pandas_csv"
+    },
+    {
+      "field": "phones",
+      "source": "resume",
+      "method": "regex"
+    },
+    {
+      "field": "skills",
+      "source": "resume",
+      "method": "regex"
+    },
+    {
+      "field": "education",
+      "source": "resume",
+      "method": "regex"
+    },
+    {
+      "field": "experience",
+      "source": "resume",
+      "method": "regex"
+    }
+  ],
+  "overall_confidence": 0.7714,
+  "field_confidences": {
+    "full_name": 0.90,
+    "emails": 0.90,
+    "phones": 0.90,
+    "headline": 0.90,
+    "skills": 0.60,
+    "education": 0.60,
+    "experience": 0.60
+  }
+}

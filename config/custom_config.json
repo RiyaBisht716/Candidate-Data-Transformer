@@ -1,0 +1,13 @@
+{
+  "fields": [
+    {"path": "full_name"},
+    {"path": "primary_email", "from": "emails[0]"},
+    {"path": "primary_phone", "from": "phones[0]"},
+    {"path": "headline"},
+    {"path": "skills"},
+    {"path": "years_experience"}
+  ],
+  "include_confidence": true,
+  "include_provenance": false,
+  "on_missing": "omit"
+}
